@@ -1,7 +1,7 @@
 """
-gui.py — Modern CustomTkinter UI for the Robot Automata Simulator  v2.1
+gui.py — Modern CustomTkinter UI for the Robot Automata Simulator  v1.0
 
-Fixes & new features vs v2.0:
+Fixes & new features vs v1.0:
   ✅ Manual-control keyboard bindings now work reliably (focus-independent,
      keys bound on root after short delay so CTk internals are fully loaded).
   ✅ Click-to-place packages on the grid (left-click toggles a 📦 on any cell).
@@ -821,7 +821,7 @@ class App(ctk.CTk):
         super().__init__()
         ctk.set_appearance_mode("dark")
         ctk.set_default_color_theme("blue")
-        self.title("AUTOMATA ROBOT SIMULATOR  //  v2.1")
+        self.title("AUTOMATA ROBOT SIMULATOR - V1.0")
         self.geometry("1440x920")
         self.minsize(1100, 760)
         self.configure(fg_color=P["bg"])
@@ -846,7 +846,7 @@ class App(ctk.CTk):
                      font=("Courier New", 16, "bold"),
                      text_color=P["accent"], justify="left").grid(
             row=0, column=0, padx=20, pady=14, sticky="w")
-        ctk.CTkLabel(logo, text="DFA SIMULATOR v2.1",
+        ctk.CTkLabel(logo, text="DFA SIMULATOR v1.0",
                      font=FTiny, text_color=P["fg3"]).grid(
             row=1, column=0, padx=20, pady=(0, 14), sticky="w")
 
